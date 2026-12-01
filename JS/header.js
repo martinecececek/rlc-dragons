@@ -20,6 +20,11 @@
             { label: "Účetnictví", href: "./ucetnictvi.html" },
          ],
       },
+      {
+         label: "E-shop",
+         href: "https://www.yourclub.cz/kategorie/rlc-dragons-krupka/",
+         external: true,
+      },
    ];
 
    function isActive(href) {
@@ -29,6 +34,9 @@
 
    function buildNavHTML() {
       return NAV_ITEMS.map((item) => {
+         if (item.external) {
+            return `<a class="nav-link" href="${item.href}" target="_blank" rel="noreferrer">${item.label}</a>`;
+         }
          if (item.dropdown) {
             const dropdownActive = item.dropdown.some((d) => isActive(d.href));
             const items = item.dropdown

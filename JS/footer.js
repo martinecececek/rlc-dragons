@@ -21,6 +21,11 @@
                </div>
             </div>
 
+            <div class="footer-main-sponsor">
+               <span class="footer-main-sponsor-label">Hlavní sponzor</span>
+               <img src="./assets/mcrn_yoursport%20c%CC%8Cerne%CC%81.png" alt="MCRN Yoursport" />
+            </div>
+
             <div class="footer-logos" aria-label="Partneři / loga">
                <img src="./assets/knauf.png" alt="Knauf" />
                <img src="./assets/teplice.jpg" alt="Teplice" />
@@ -46,6 +51,7 @@
                   <h4>Finance</h4>
                   <a href="./sponzori.html">Sponzoři</a>
                   <a href="./ucetnictvi.html">Účetnictví</a>
+                  <a href="https://www.yourclub.cz/kategorie/rlc-dragons-krupka/" target="_blank" rel="noreferrer">E-shop</a>
                </div>
                <div class="footer-col">
                   <h4>Dospělí</h4>
